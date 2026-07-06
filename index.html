@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Coffee Reviews</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#000;
+color:#FFD700;
+}
+
+header{
+background:white;
+color:black;
+padding:20px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+header h1{
+font-size:35px;
+margin-bottom:10px;
+}
+
+nav a{
+text-decoration:none;
+color:black;
+font-weight:bold;
+margin:15px;
+font-size:18px;
+}
+
+nav a:hover{
+color:#DAA520;
+}
+
+section{
+padding:60px;
+}
+
+.hero{
+text-align:center;
+padding:80px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+line-height:30px;
+}
+
+button{
+padding:12px 25px;
+background:#FFD700;
+color:black;
+font-weight:bold;
+border:none;
+cursor:pointer;
+margin-top:20px;
+font-size:18px;
+border-radius:5px;
+}
+
+button:hover{
+background:white;
+}
+
+h2{
+margin-bottom:20px;
+text-align:center;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111;
+padding:20px;
+border-left:5px solid gold;
+border-radius:10px;
+}
+
+.card:hover{
+transform:scale(1.03);
+transition:.3s;
+}
+
+.menu-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.menu-item{
+background:#111;
+padding:20px;
+border-radius:10px;
+text-align:center;
+}
+
+.menu-item h3{
+margin-bottom:15px;
+}
+
+.menu-item ul{
+list-style:none;
+}
+
+.menu-item li{
+padding:5px;
+}
+
+.review-form{
+width:70%;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin:10px 0;
+font-size:16px;
+}
+
+#reviewList .card{
+margin-top:20px;
+}
+
+footer{
+background:#111;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>☕ MHM Coffee Reviews</h1>
+
+<nav>
+
+<a href="#home">Home</a>
+
+<a href="#reviews">Coffee Reviews</a>
+
+<a href="#menu">Menu</a>
+
+<a href="#feedback">Your Review</a>
+
+</nav>
+
+</header>
+
+<section id="home" class="hero">
+
+<h2>only for Coffee Lovers </h2>
+
+<p>
+
+Discover the best coffee reviews from India and around the world.
+
+Find delicious drinks, donuts, cookies, croissants, teas and sandwiches.
+
+Share your experience with coffee lovers everywhere.
+
+</p>
+
+<button onclick="welcome()">Explore Now</button>
+
+</section>
+
+<section id="reviews">
+
+<h2>🌍 Coffee Reviews</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>🇮🇳 India</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+
+<p>Rich aroma with strong taste. Cappuccino and Cold Coffee are customer favourites.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🇮🇹 Italy</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+
+<p>Authentic Espresso with premium roasted beans. Famous worldwide.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🇺🇸 USA</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐☆</p>
+
+<p>Large variety of Latte, Mocha and Frappuccino drinks.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🇫🇷 France</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+
+<p>Excellent coffee served with fresh buttery croissants.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🇯🇵 Japan</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐☆</p>
+
+<p>Minimalist cafés serving premium iced coffee and matcha drinks.</p>
+
+</div>
+
+<div class="card">
+
+<h3>🇦🇺 Australia</h3>
+
+<p><b>Rating:</b> ⭐⭐⭐⭐⭐</p>
+
+<p>Flat White is one of the most popular coffee choices.</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="menu">
+
+<h2>🍽 Our Menu</h2>
+
+<div class="menu-grid">
+
+<div class="menu-item">
+
+<h3>☕ Coffee</h3>
+
+<ul>
+
+<li>Espresso</li>
+
+<li>Cappuccino</li>
+
+<li>Latte</li>
+
+<li>Americano</li>
+
+<li>Mocha</li>
+
+<li>Cold Coffee</li>
+
+</ul>
+
+</div>
+
+<div class="menu-item">
+
+<h3>🍵 Tea</h3>
+
+<ul>
+
+<li>Green Tea</li>
+
+<li>Black Tea</li>
+
+<li>Lemon Tea</li>
+
+<li>Masala Tea</li>
+
+</ul>
+
+</div>
+
+<div class="menu-item">
+
+<h3>🍩 Donuts</h3>
+
+<ul>
+
+<li>Chocolate</li>
+
+<li>Strawberry</li>
+
+<li>Glazed</li>
+
+<li>Vanilla</li>
+
+</ul>
+
+</div>
+
+<div class="menu-item">
+
+<h3>🥐 Croissants</h3>
+
+<ul>
+
+<li>Butter</li>
+
+<li>Chocolate</li>
+
+<li>Cheese</li>
+
+</ul>
+
+</div>
+
+<div class="menu-item">
+
+<h3>🍪 Cookies</h3>
+
+<ul>
+
+<li>Chocolate Chip</li>
+
+<li>Butter Cookie</li>
+
+<li>Oatmeal</li>
+
+<li>Double Choco</li>
+
+</ul>
+
+</div>
+
+<div class="menu-item">
+
+<h3>🥪 Sandwiches</h3>
+
+<ul>
+
+<li>Veg Sandwich</li>
+
+<li>Paneer Sandwich</li>
+
+<li>Cheese Sandwich</li>
+
+<li>Grilled Sandwich</li>
+
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="feedback">
+
+<h2>📝 Write Your Review</h2>
+
+<div class="review-form">
+
+<input type="text" id="name" placeholder="Your Name">
+
+<textarea id="review" rows="5" placeholder="Write your review here..."></textarea>
+
+<button onclick="addReview()">Submit Review</button>
+
+<div id="reviewList"></div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>☕ Global Coffee Reviews</h3>
+
+<p>Made with ❤️ for Coffee Lovers</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+<script>
+
+function welcome(){
+
+alert("Welcome to Global Coffee Reviews!");
+
+}
+
+function addReview(){
+
+let name=document.getElementById("name").value;
+
+let review=document.getElementById("review").value;
+
+if(name=="" || review==""){
+
+alert("Please fill all fields.");
+
+return;
+
+}
+
+let card=document.createElement("div");
+
+card.className="card";
+
+card.innerHTML="<h3>"+name+"</h3><p>"+review+"</p>";
+
+document.getElementById("reviewList").appendChild(card);
+
+document.getElementById("name").value="";
+
+document.getElementById("review").value="";
+
+alert("Thank you for your review!");
+
+}
+
+</script>
+
+</body>
+</html>
